@@ -2,7 +2,13 @@
 
 
 # 💫 About Me:
-MY name is alusani tshimange <br>I love tech stuff<br>I love cyber security and its my journey and im doing it at university<br>I working on lets defend  SOC Analyst Learning Path<br>I have done active directory windows server project, linux server to implement user and group management, and also wireshark and packet tracer project, and also splunk (siem) and even python for scripts
+## 👨‍💻 About Me
+
+I am a cybersecurity and network engineering student focused on building real-world skills through hands-on projects.
+
+I have experience with networking, Linux security, Active Directory, SIEM (Splunk), and Python automation. My goal is to become a SOC Analyst and grow into a cybersecurity engineer role.
+
+I am committed to continuous learning and applying practical solutions to real-world security challenges.
 
 
 ## 🌐 Socials:
@@ -21,10 +27,4 @@ MY name is alusani tshimange <br>I love tech stuff<br>I love cyber security and 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=tshimangealusani1-Cyber&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
----
-[![](https://komarev.com/ghpvc/?username=tshimangealusani1-Cyber&icon=4&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
